@@ -15,6 +15,15 @@ After writing a few of these download functions (in the downloads.R file), I've 
 * Look through the metadata and begin to figure out which columns are useful, what the units are, etc.
 * You can use `names(data)` to pull out just the names for each column, which can make it easier to extract just the ones you'd like to keep.
 * Make sure that any meaningless info is removed, and that NAs are in place where data is absent.
+
+## How to use `.df.melt`
+**You cannot write a download function without using `.df.melt`**. `.df.melt` turns your downloaded data into a format that `natdb` can work with. If you don't use this function, you may as well not have bothered writing a function at all! `.df.melt` takes four arguments, only two of which are required:
+
+* `data` - a `data.frame` containing all of the trait measurements you have downloaded.
+* `species` - the name of the column in `data` that contains the species names of the trait measurements
+* `units` - (optional, but recommended!) the units of each of column in `data`, in the order they appear, with nothing (no `NA` - nothing!) for column `species`
+* `metadata` - (optional, but recommended!) a `data.frame` containing the meta-data for everything in `data`. This could be things like the longitude and latitude at which a measurement was made, which is useful information but isn't a trait.
+
 * Some notes about constructing your functions:
 
         # name your function with the author and year; if there is more than one dataset from a paper, use a, b, c... after the author name/year
