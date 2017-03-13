@@ -13,3 +13,10 @@ While writing a download function, you should be defining _meta-data_. As with v
 | Longitude of observation | longitude |
 
 
+Units are, sadly, easy to get right and easy to get wrong :D Follow SI standards for reporting units, making note of the following:
+
+* Simplify units wherever possible. For example, meters per second would be written as "m/s", but meters per second squared (acceleration) would be written as "m s^-2" and *not* "m/s/s". Do not write "meters", write "m" - it's unambiguous if you use SI units.
+* A space between units means _product_ (multiply) and is _required_. Thus writing "m g" means "meters times grams"; it would be wrong to write "m*g" or "mg". There is *no* other whitespace in a unit definition.
+* "^" means "to the power of", "/" means "divided by"
+
+If you follow the three rules above, it will be easy for others to make use of the units in the package.
