@@ -6,6 +6,8 @@ After writing a few of these download functions (in the downloads.R file), I've 
 
 * After opening up R, there are a few things you need to load in before running any of the `downloads.R` code:
     * `library(reshape2)`
+    * `library(devtools)`
+    * `install_github("willpearse/fulltext")`
     * `library(fulltext)`
     * `source('/path/to/natdb/R/utility.R')`
 
