@@ -10,7 +10,7 @@ Many of these things might be familiar to you, but I figured it might be useful 
 * Once you've cloned the NaTDB repository to your computer, you'll need to be frequently committing and pushing your edits:
 
         git commit -am "message about commit"
-        git push --all
+        git push
 * You can also use `git status` to see what needs to be committed or pushed.
 * Other useful commands include:
 
